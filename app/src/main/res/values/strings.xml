@@ -55,6 +55,19 @@
     <string name="sign_up_success">Account created</string>
     <string name="sign_up_back">Back to Sign In</string>
 
+    <string name="verification_title">Verify your email</string>
+    <string name="verification_subtitle">Enter the 4-digit verification code we sent to</string>
+    <string name="verification_hint_code">4-digit code</string>
+    <string name="verification_button">Verify</string>
+    <string name="verification_resend">Resend code</string>
+    <string name="verification_code_sent_demo">Verification code sent to %1$s: %2$s</string>
+    <string name="verification_send_failed">Couldn\'t send the verification email. Please try again.</string>
+    <string name="verification_resent">A new code has been sent</string>
+    <string name="verification_success">Email verified</string>
+    <string name="verification_error_length">Enter the 4-digit code</string>
+    <string name="verification_error_invalid">Incorrect code, please try again</string>
+    <string name="verification_back">Back</string>
+
     <string name="antrean_number">No: %1$s</string>
     <string name="antrean_company">Perusahaan: %1$s</string>
     <string name="antrean_booking">Booking: %1$s</string>

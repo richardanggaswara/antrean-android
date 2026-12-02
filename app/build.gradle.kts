@@ -1,8 +1,20 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("com.google.devtools.ksp")
 }
+
+val otpProperties = Properties().apply {
+    val file = rootProject.file("local.properties")
+    if (file.exists()) {
+        file.inputStream().use { load(it) }
+    }
+}
+
+fun otpValue(name: String): String =
+    otpProperties.getProperty(name) ?: System.getenv(name) ?: ""
 
 android {
     namespace = "com.example.antrean"
@@ -14,6 +26,11 @@ android {
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
+
+        val otpUrl = otpValue("OTP_API_URL").replace("\\", "\\\\").replace("\"", "\\\"")
+        val otpKey = otpValue("OTP_API_KEY").replace("\\", "\\\\").replace("\"", "\\\"")
+        buildConfigField("String", "OTP_API_URL", "\"$otpUrl\"")
+        buildConfigField("String", "OTP_API_KEY", "\"$otpKey\"")
     }
 
     buildTypes {
@@ -34,6 +51,7 @@ android {
     }
     buildFeatures {
         viewBinding = true
+        buildConfig = true
     }
 }
 

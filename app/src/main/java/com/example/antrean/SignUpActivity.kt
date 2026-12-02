@@ -24,12 +24,18 @@ import com.example.antrean.data.Login
 import com.example.antrean.data.LoginCustomer
 import com.example.antrean.data.Pegawai
 import com.example.antrean.databinding.ActivitySignUpBinding
+import com.example.antrean.verification.OtpDelivery
+import com.example.antrean.verification.OtpDeliveryFactory
+import com.example.antrean.verification.OtpGenerator
+import com.example.antrean.verification.VerificationCodeStore
 import com.google.android.material.textfield.TextInputLayout
 import kotlinx.coroutines.launch
 
 class SignUpActivity : AppCompatActivity() {
     private lateinit var binding: ActivitySignUpBinding
     private lateinit var db: AntreanDatabase
+    private lateinit var verificationStore: VerificationCodeStore
+    private lateinit var otpDelivery: OtpDelivery
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -37,6 +43,8 @@ class SignUpActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         db = AntreanDatabase.getDatabase(this)
+        verificationStore = VerificationCodeStore(this)
+        otpDelivery = OtpDeliveryFactory.create(this)
         setupNavigation()
         setupPrivacyPolicyLink()
         setupConsentLinks()
@@ -140,7 +148,15 @@ class SignUpActivity : AppCompatActivity() {
         lifecycleScope.launch {
             try {
                 saveAccount(email, name, password, isEmployee)
-                Toast.makeText(this@SignUpActivity, R.string.sign_up_success, Toast.LENGTH_SHORT).show()
+                val sent = sendVerificationCode(email)
+                startActivity(VerificationActivity.newIntent(this@SignUpActivity, email))
+                if (!sent) {
+                    Toast.makeText(
+                        this@SignUpActivity,
+                        R.string.verification_send_failed,
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
                 finish()
             } catch (_: SQLiteConstraintException) {
                 binding.tilEmailCustomer.error = getString(R.string.sign_up_error_exists)
@@ -148,6 +164,12 @@ class SignUpActivity : AppCompatActivity() {
                 binding.btnSignUp.isEnabled = true
             }
         }
+    }
+
+    private suspend fun sendVerificationCode(email: String): Boolean {
+        val code = OtpGenerator.generate()
+        verificationStore.save(email, code)
+        return otpDelivery.deliver(email, code)
     }
 
     private suspend fun saveAccount(email: String, name: String, password: String, isEmployee: Boolean) {

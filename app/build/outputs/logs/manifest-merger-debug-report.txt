@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:2:1-32:12
-INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:2:1-32:12
-INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:2:1-32:12
-INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:2:1-32:12
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:2:1-39:12
+INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:2:1-39:12
+INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:2:1-39:12
+INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:2:1-39:12
 MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\richa\.gradle\caches\transforms-3\2765027b9e63f8e64e62900332a65c2a\transformed\viewbinding-8.2.2\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\richa\.gradle\caches\transforms-3\1e6c5b40ac2c41c4ccc721154c7d4f9f\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\richa\.gradle\caches\transforms-3\d86500cbaeae629ddd43b7e7a428eba1\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
@@ -60,9 +60,13 @@ MERGED from [androidx.print:print:1.0.0] C:\Users\richa\.gradle\caches\transform
 		INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml
 	xmlns:android
 		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:4:22-64
 application
-ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:4:5-30:19
-INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:4:5-30:19
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:6:5-37:19
+INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:6:5-37:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\richa\.gradle\caches\transforms-3\1e6c5b40ac2c41c4ccc721154c7d4f9f\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\richa\.gradle\caches\transforms-3\1e6c5b40ac2c41c4ccc721154c7d4f9f\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\richa\.gradle\caches\transforms-3\d86500cbaeae629ddd43b7e7a428eba1\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -86,55 +90,65 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\richa\.gradle\cach
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] C:\Users\richa\.gradle\caches\transforms-3\5557dab87c632454f8101a87acd32e88\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:7:9-35
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:10:9-35
 	android:label
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:6:9-41
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:8:9-41
 	android:allowBackup
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:5:9-35
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:7:9-35
 	android:theme
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:8:9-48
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:11:9-48
+	android:networkSecurityConfig
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:9:9-69
 activity#com.example.antrean.LoginActivity
-ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:9:9-17:20
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:12:9-20:20
 	android:windowSoftInputMode
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:12:13-55
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:15:13-55
 	android:exported
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:11:13-36
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:14:13-36
 	android:name
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:10:13-42
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:13:13-42
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:13:13-16:29
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:16:13-19:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:14:17-69
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:17:17-69
 	android:name
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:14:25-66
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:17:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:15:17-77
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:18:17-77
 	android:name
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:15:27-74
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:18:27-74
 activity#com.example.antrean.SignUpActivity
-ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:18:9-20:40
-	android:exported
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:20:13-37
-	android:name
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:19:13-43
-activity#com.example.antrean.MainActivity
 ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:21:9-23:40
 	android:exported
 		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:23:13-37
 	android:name
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:22:13-41
-activity#com.example.antrean.PrivacyPolicyActivity
-ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:24:9-26:40
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:22:13-43
+activity#com.example.antrean.VerificationActivity
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:24:9-27:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:27:13-55
 	android:exported
 		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:26:13-37
 	android:name
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:25:13-50
-activity#com.example.antrean.SupportCenterActivity
-ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:27:9-29:40
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:25:13-49
+activity#com.example.antrean.MainActivity
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:28:9-30:40
 	android:exported
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:29:13-37
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:30:13-37
 	android:name
-		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:28:13-50
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:29:13-41
+activity#com.example.antrean.PrivacyPolicyActivity
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:31:9-33:40
+	android:exported
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:33:13-37
+	android:name
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:32:13-50
+activity#com.example.antrean.SupportCenterActivity
+ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:34:9-36:40
+	android:exported
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:36:13-37
+	android:name
+		ADDED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:35:13-50
 uses-sdk
 INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml

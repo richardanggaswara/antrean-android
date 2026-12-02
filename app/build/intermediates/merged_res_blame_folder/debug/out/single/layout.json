@@ -8,6 +8,10 @@
         "source": "com.example.antrean.app-main-39:/layout/activity_main.xml"
     },
     {
+        "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/activity_verification.xml",
+        "source": "com.example.antrean.app-main-39:/layout/activity_verification.xml"
+    },
+    {
         "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/activity_support_center.xml",
         "source": "com.example.antrean.app-main-39:/layout/activity_support_center.xml"
     },

@@ -3193,6 +3193,7 @@ id btnCancel
 id btnGoogleSignIn
 id btnLogin
 id btnSignUp
+id btnVerify
 id buttonPanel
 id cache_measures
 id callMeasure
@@ -3285,6 +3286,7 @@ id etIdPegawai
 id etLoket
 id etNamaCustomer
 id etNomor
+id etOtp
 id etPassword
 id etPasswordCustomer
 id etPerusahaan
@@ -3581,6 +3583,7 @@ id tilConfirmPasswordCustomer
 id tilEmailCustomer
 id tilIdPegawai
 id tilNamaCustomer
+id tilOtp
 id tilPassword
 id tilPasswordCustomer
 id time
@@ -3608,15 +3611,18 @@ id tvNomor
 id tvPerusahaan
 id tvPrivacyNotice
 id tvQr
+id tvResend
 id tvSignUpFooter
 id tvSisa
 id tvStatus
 id tvTanggal
+id tvVerificationEmail
 id unchecked
 id uniform
 id unlabeled
 id up
 id useLogo
+id verificationToolbar
 id vertical_only
 id view_offset_helper
 id view_transition
@@ -3754,6 +3760,7 @@ layout activity_main
 layout activity_privacy_policy
 layout activity_sign_up
 layout activity_support_center
+layout activity_verification
 layout custom_dialog
 layout design_bottom_navigation_item
 layout design_bottom_sheet_dialog
@@ -4065,6 +4072,18 @@ string status_bar_notification_info_overflow
 string support_center_body
 string support_center_link
 string support_center_title
+string verification_back
+string verification_button
+string verification_code_sent_demo
+string verification_error_invalid
+string verification_error_length
+string verification_hint_code
+string verification_resend
+string verification_resent
+string verification_send_failed
+string verification_subtitle
+string verification_success
+string verification_title
 style AlertDialog_AppCompat
 style AlertDialog_AppCompat_Light
 style Animation_AppCompat_Dialog
@@ -5335,3 +5354,4 @@ styleable ViewPager2 android_orientation
 styleable ViewStubCompat android_id android_layout android_inflatedId
 styleable ViewTransition android_id SharedValue SharedValueId clearsTag duration ifTagNotSet ifTagSet motionInterpolator motionTarget onStateTransition pathMotionArc setsTag transitionDisable upDuration viewTransitionMode
 styleable include constraintSet
+xml network_security_config

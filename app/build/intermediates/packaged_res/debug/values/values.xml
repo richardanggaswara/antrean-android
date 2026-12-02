@@ -78,6 +78,18 @@
     <string name="support_center_body">For help with your account or an existing queue, contact your Queap administrator or the support team listed by your organization.\n\nInclude the email address used for your account and a short description of the issue so we can help you faster.</string>
     <string name="support_center_link">Support Center</string>
     <string name="support_center_title">Support Center</string>
+    <string name="verification_back">Back</string>
+    <string name="verification_button">Verify</string>
+    <string name="verification_code_sent_demo">Verification code sent to %1$s: %2$s</string>
+    <string name="verification_error_invalid">Incorrect code, please try again</string>
+    <string name="verification_error_length">Enter the 4-digit code</string>
+    <string name="verification_hint_code">4-digit code</string>
+    <string name="verification_resend">Resend code</string>
+    <string name="verification_resent">A new code has been sent</string>
+    <string name="verification_send_failed">Couldn\'t send the verification email. Please try again.</string>
+    <string name="verification_subtitle">Enter the 4-digit verification code we sent to</string>
+    <string name="verification_success">Email verified</string>
+    <string name="verification_title">Verify your email</string>
     <style name="Theme.AntreanApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/coral</item>
         <item name="colorPrimaryVariant">@color/soft_blue_dark</item>
