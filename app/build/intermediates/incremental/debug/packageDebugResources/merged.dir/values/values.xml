@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sign_up_account_types">
+        <item>@string/sign_up_account_customer</item>
+        <item>@string/sign_up_account_employee</item>
+    </string-array>
+    <color name="coral">#F26B5B</color>
+    <color name="coral_dark">#D95144</color>
+    <color name="cream">#FFF8F5</color>
+    <color name="ink">#3A2E2B</color>
+    <color name="muted">#8C7C77</color>
+    <color name="soft_blue">#5E93C8</color>
+    <color name="soft_blue_dark">#3F6E9E</color>
+    <color name="soft_blue_highlight">#263F6E9E</color>
+    <color name="soft_blue_light">#E8F3FF</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="login_logo_size">104dp</dimen>
+    <dimen name="login_wave_height">36dp</dimen>
+    <string name="antrean_booking">Booking: %1$s</string>
+    <string name="antrean_company">Perusahaan: %1$s</string>
+    <string name="antrean_counter">Loket: %1$s</string>
+    <string name="antrean_estimate">Estimasi: %1$s</string>
+    <string name="antrean_number">No: %1$s</string>
+    <string name="antrean_qr">QR: %1$s</string>
+    <string name="antrean_remaining">Sisa: %1$d</string>
+    <string name="antrean_status_active">Status: Aktif</string>
+    <string name="antrean_status_cancelled">Status: DIBATALKAN</string>
+    <string name="antrean_time">Waktu: %1$s</string>
+    <string name="app_name">Antrean App</string>
+    <string name="login_brand">QueAp</string>
+    <string name="login_button">Sign In</string>
+    <string name="login_error_id">ID wajib diisi</string>
+    <string name="login_error_invalid">ID atau kata sandi salah</string>
+    <string name="login_error_password">Kata sandi wajib diisi</string>
+    <string name="login_footer_prefix">"Don\'t have an account? "</string>
+    <string name="login_forgot">Lupa sandi?</string>
+    <string name="login_forgot_message">Hubungi administrator untuk mengatur ulang kata sandi.</string>
+    <string name="login_form_title">Sign In</string>
+    <string name="login_form_title_employee">Sign In Employee</string>
+    <string name="login_form_title_user">Sign In User</string>
+    <string name="login_google">Sign in with google</string>
+    <string name="login_google_unavailable">Google sign-in is not available yet.</string>
+    <string name="login_id_hint">Email Employee</string>
+    <string name="login_id_hint_customer">Email Customer</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_remember">Ingat saya</string>
+    <string name="login_sign_up">Sign up</string>
+    <string name="login_tab_company">Company</string>
+    <string name="login_tab_user">User</string>
+    <string name="main_added">Antrean ditambah</string>
+    <string name="main_cancelled">Antrean dibatalkan</string>
+    <string name="main_error_required">Nomor &amp; id_perusahaan wajib diisi</string>
+    <string name="privacy_policy_body">Queap uses the information you provide to create and manage your account, including your name, email address, and phone number.\n\nQueap does not share your information with third parties except as needed to provide the service or as required by law. Contact your administrator to update or remove your information.</string>
+    <string name="privacy_policy_link">Privacy Policy</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="sign_up_account_customer">Customer</string>
+    <string name="sign_up_account_employee">Employee</string>
+    <string name="sign_up_back">Back to Sign In</string>
+    <string name="sign_up_button">Create customer account</string>
+    <string name="sign_up_button_employee">Create employee account</string>
+    <string name="sign_up_error_confirm_password">Please confirm your password</string>
+    <string name="sign_up_error_email">Email is required</string>
+    <string name="sign_up_error_email_invalid">Enter a valid email</string>
+    <string name="sign_up_error_exists">This email is already registered</string>
+    <string name="sign_up_error_name">Name is required</string>
+    <string name="sign_up_error_password">Password is required</string>
+    <string name="sign_up_error_password_mismatch">Passwords do not match</string>
+    <string name="sign_up_hint_account_type">Account type</string>
+    <string name="sign_up_hint_confirm_password">Confirm Password</string>
+    <string name="sign_up_hint_email">Email</string>
+    <string name="sign_up_hint_name">Name</string>
+    <string name="sign_up_hint_password">Password</string>
+    <string name="sign_up_message">Create your account.</string>
+    <string name="sign_up_notifications">By ticking this box you confirm you have read and accept out Privacy Policy indicate your consent to receiving notification about further Queap announcement. Please visit our Support Center to contact if there are further issues</string>
+    <string name="sign_up_privacy_notice">Queap will process your information in accordance with our Privacy Policy</string>
+    <string name="sign_up_success">Account created</string>
+    <string name="sign_up_title">Create account</string>
+    <string name="support_center_body">For help with your account or an existing queue, contact your Queap administrator or the support team listed by your organization.\n\nInclude the email address used for your account and a short description of the issue so we can help you faster.</string>
+    <string name="support_center_link">Support Center</string>
+    <string name="support_center_title">Support Center</string>
+    <style name="Theme.AntreanApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/coral</item>
+        <item name="colorPrimaryVariant">@color/soft_blue_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/coral_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/soft_blue_dark</item>
+    </style>
+</resources>

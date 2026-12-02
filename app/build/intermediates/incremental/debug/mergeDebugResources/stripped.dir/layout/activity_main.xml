@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <EditText
+        android:id="@+id/etNomor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="nomor_antrean" />
+
+    <EditText
+        android:id="@+id/etPerusahaan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="id_perusahaan" />
+
+    <EditText
+        android:id="@+id/etBooking"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="id_booking" />
+
+    <EditText
+        android:id="@+id/etSisa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="sisa_antrean (angka)"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/etLoket"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="id_loket" />
+
+    <EditText
+        android:id="@+id/etQr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="qr_code" />
+
+    <EditText
+        android:id="@+id/etEstimasi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="estimasi_waktu (contoh: 10 menit)" />
+
+    <EditText
+        android:id="@+id/etTanggal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="tanggal_waktu (contoh: 2026-11-19 10:00)" />
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tambah Antrean" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingTop="8dp" />
+
+</LinearLayout>

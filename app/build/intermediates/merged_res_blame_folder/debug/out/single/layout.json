@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/activity_login.xml",
+        "source": "com.example.antrean.app-main-39:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.example.antrean.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/activity_support_center.xml",
+        "source": "com.example.antrean.app-main-39:/layout/activity_support_center.xml"
+    },
+    {
+        "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/activity_sign_up.xml",
+        "source": "com.example.antrean.app-main-39:/layout/activity_sign_up.xml"
+    },
+    {
+        "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/item_antrean.xml",
+        "source": "com.example.antrean.app-main-39:/layout/item_antrean.xml"
+    },
+    {
+        "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/activity_privacy_policy.xml",
+        "source": "com.example.antrean.app-main-39:/layout/activity_privacy_policy.xml"
+    }
+]
