@@ -24,7 +24,7 @@
 17-->[androidx.core:core:1.12.0] C:\Users\richa\.gradle\caches\transforms-3\5557dab87c632454f8101a87acd32e88\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
 18
 19    <application
-19-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:6:5-37:19
+19-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:6:5-41:19
 20        android:allowBackup="true"
 20-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:7:9-35
 21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
@@ -79,92 +79,100 @@
 47            android:exported="false" />
 47-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:30:13-37
 48        <activity
-48-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:31:9-33:40
-49            android:name="com.example.antrean.PrivacyPolicyActivity"
-49-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:32:13-50
-50            android:exported="false" />
+48-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:31:9-34:58
+49            android:name="com.example.antrean.BookingActivity"
+49-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:32:13-44
+50            android:exported="false"
 50-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:33:13-37
-51        <activity
-51-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:34:9-36:40
-52            android:name="com.example.antrean.SupportCenterActivity"
-52-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:35:13-50
-53            android:exported="false" />
-53-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:36:13-37
-54
-55        <provider
-55-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
-56            android:name="androidx.startup.InitializationProvider"
-56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
-57            android:authorities="com.example.antrean.androidx-startup"
-57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
-58            android:exported="false" >
-58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
-59            <meta-data
-59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
-60                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
-61                android:value="androidx.startup" />
-61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
-62            <meta-data
-62-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\richa\.gradle\caches\transforms-3\b4cde4ef59b783a525cb3679538261d7\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
-63                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-63-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\richa\.gradle\caches\transforms-3\b4cde4ef59b783a525cb3679538261d7\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
-64                android:value="androidx.startup" />
-64-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\richa\.gradle\caches\transforms-3\b4cde4ef59b783a525cb3679538261d7\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
-65            <meta-data
-65-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
-66                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-66-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
-67                android:value="androidx.startup" />
-67-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
-68        </provider>
-69
-70        <service
-70-->[androidx.room:room-runtime:2.6.1] C:\Users\richa\.gradle\caches\transforms-3\390021afa695a48c033d1f2f692e3646\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
-71            android:name="androidx.room.MultiInstanceInvalidationService"
-71-->[androidx.room:room-runtime:2.6.1] C:\Users\richa\.gradle\caches\transforms-3\390021afa695a48c033d1f2f692e3646\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
-72            android:directBootAware="true"
-72-->[androidx.room:room-runtime:2.6.1] C:\Users\richa\.gradle\caches\transforms-3\390021afa695a48c033d1f2f692e3646\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
-73            android:exported="false" />
-73-->[androidx.room:room-runtime:2.6.1] C:\Users\richa\.gradle\caches\transforms-3\390021afa695a48c033d1f2f692e3646\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
-74
-75        <receiver
-75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
-76            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
-77            android:directBootAware="false"
-77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
-78            android:enabled="true"
-78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
-79            android:exported="true"
-79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
-80            android:permission="android.permission.DUMP" >
-80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
-81            <intent-filter>
-81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
-82                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
-82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
-83            </intent-filter>
-84            <intent-filter>
-84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
-85                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
-85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
-86            </intent-filter>
-87            <intent-filter>
-87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
-88                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
-88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
-89            </intent-filter>
-90            <intent-filter>
-90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
-91                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
-91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
-92            </intent-filter>
-93        </receiver>
-94    </application>
-95
-96</manifest>
+51            android:windowSoftInputMode="adjustResize" />
+51-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:34:13-55
+52        <activity
+52-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:35:9-37:40
+53            android:name="com.example.antrean.PrivacyPolicyActivity"
+53-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:36:13-50
+54            android:exported="false" />
+54-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:37:13-37
+55        <activity
+55-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:38:9-40:40
+56            android:name="com.example.antrean.SupportCenterActivity"
+56-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:39:13-50
+57            android:exported="false" />
+57-->C:\Users\richa\antrean-android\app\src\main\AndroidManifest.xml:40:13-37
+58
+59        <provider
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+60            android:name="androidx.startup.InitializationProvider"
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+61            android:authorities="com.example.antrean.androidx-startup"
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+62            android:exported="false" >
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+63            <meta-data
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+65                android:value="androidx.startup" />
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\richa\.gradle\caches\transforms-3\b0ab0768901b57d1887a2ef9573558cf\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+66            <meta-data
+66-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\richa\.gradle\caches\transforms-3\b4cde4ef59b783a525cb3679538261d7\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+67-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\richa\.gradle\caches\transforms-3\b4cde4ef59b783a525cb3679538261d7\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+68                android:value="androidx.startup" />
+68-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\richa\.gradle\caches\transforms-3\b4cde4ef59b783a525cb3679538261d7\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+69            <meta-data
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+71                android:value="androidx.startup" />
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+72        </provider>
+73
+74        <service
+74-->[androidx.room:room-runtime:2.6.1] C:\Users\richa\.gradle\caches\transforms-3\390021afa695a48c033d1f2f692e3646\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+75            android:name="androidx.room.MultiInstanceInvalidationService"
+75-->[androidx.room:room-runtime:2.6.1] C:\Users\richa\.gradle\caches\transforms-3\390021afa695a48c033d1f2f692e3646\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+76            android:directBootAware="true"
+76-->[androidx.room:room-runtime:2.6.1] C:\Users\richa\.gradle\caches\transforms-3\390021afa695a48c033d1f2f692e3646\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+77            android:exported="false" />
+77-->[androidx.room:room-runtime:2.6.1] C:\Users\richa\.gradle\caches\transforms-3\390021afa695a48c033d1f2f692e3646\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+78
+79        <receiver
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+81            android:directBootAware="false"
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+82            android:enabled="true"
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+83            android:exported="true"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+84            android:permission="android.permission.DUMP" >
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\richa\.gradle\caches\transforms-3\eb5d65408707448ced68a72abb31bf9a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+96            </intent-filter>
+97        </receiver>
+98    </application>
+99
+100</manifest>

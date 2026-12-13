@@ -12,6 +12,9 @@ interface PerusahaanDao {
     @Query("SELECT * FROM perusahaan ORDER BY id_perusahaan DESC")
     fun getAll(): Flow<List<Perusahaan>>
 
+    @Query("SELECT * FROM perusahaan WHERE id_perusahaan = :idPerusahaan LIMIT 1")
+    suspend fun getById(idPerusahaan: String): Perusahaan?
+
     @Insert
     suspend fun insert(item: Perusahaan)
 

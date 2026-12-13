@@ -12,6 +12,9 @@ interface CustomerDao {
     @Query("SELECT * FROM customer ORDER BY id_customer DESC")
     fun getAll(): Flow<List<Customer>>
 
+    @Query("SELECT * FROM customer WHERE id_customer = :idCustomer LIMIT 1")
+    suspend fun getById(idCustomer: String): Customer?
+
     @Insert
     suspend fun insert(item: Customer)
 

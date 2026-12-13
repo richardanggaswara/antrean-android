@@ -20,6 +20,10 @@
         "source": "com.example.antrean.app-main-39:/layout/activity_verification.xml"
     },
     {
+        "merged": "com.example.antrean.app-merged_res-37:/layout_activity_booking.xml.flat",
+        "source": "com.example.antrean.app-main-39:/layout/activity_booking.xml"
+    },
+    {
         "merged": "com.example.antrean.app-merged_res-37:/layout_activity_support_center.xml.flat",
         "source": "com.example.antrean.app-main-39:/layout/activity_support_center.xml"
     },

@@ -1,7 +1,9 @@
 package com.example.antrean.data;
 
 import android.database.Cursor;
+import android.os.CancellationSignal;
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.room.CoroutinesRoom;
 import androidx.room.EntityDeletionOrUpdateAdapter;
 import androidx.room.EntityInsertionAdapter;
@@ -189,6 +191,52 @@ public final class CustomerDao_Impl implements CustomerDao {
         _statement.release();
       }
     });
+  }
+
+  @Override
+  public Object getById(final String idCustomer, final Continuation<? super Customer> $completion) {
+    final String _sql = "SELECT * FROM customer WHERE id_customer = ? LIMIT 1";
+    final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 1);
+    int _argIndex = 1;
+    _statement.bindString(_argIndex, idCustomer);
+    final CancellationSignal _cancellationSignal = DBUtil.createCancellationSignal();
+    return CoroutinesRoom.execute(__db, false, _cancellationSignal, new Callable<Customer>() {
+      @Override
+      @Nullable
+      public Customer call() throws Exception {
+        final Cursor _cursor = DBUtil.query(__db, _statement, false, null);
+        try {
+          final int _cursorIndexOfIdCustomer = CursorUtil.getColumnIndexOrThrow(_cursor, "id_customer");
+          final int _cursorIndexOfNamaCustomer = CursorUtil.getColumnIndexOrThrow(_cursor, "nama_customer");
+          final int _cursorIndexOfAlamatCustomer = CursorUtil.getColumnIndexOrThrow(_cursor, "alamat_customer");
+          final int _cursorIndexOfPhoneCustomer = CursorUtil.getColumnIndexOrThrow(_cursor, "phone_customer");
+          final int _cursorIndexOfEmailCustomer = CursorUtil.getColumnIndexOrThrow(_cursor, "email_customer");
+          final int _cursorIndexOfPasswordCustomer = CursorUtil.getColumnIndexOrThrow(_cursor, "password_customer");
+          final Customer _result;
+          if (_cursor.moveToFirst()) {
+            final String _tmpId_customer;
+            _tmpId_customer = _cursor.getString(_cursorIndexOfIdCustomer);
+            final String _tmpNama_customer;
+            _tmpNama_customer = _cursor.getString(_cursorIndexOfNamaCustomer);
+            final String _tmpAlamat_customer;
+            _tmpAlamat_customer = _cursor.getString(_cursorIndexOfAlamatCustomer);
+            final String _tmpPhone_customer;
+            _tmpPhone_customer = _cursor.getString(_cursorIndexOfPhoneCustomer);
+            final String _tmpEmail_customer;
+            _tmpEmail_customer = _cursor.getString(_cursorIndexOfEmailCustomer);
+            final String _tmpPassword_customer;
+            _tmpPassword_customer = _cursor.getString(_cursorIndexOfPasswordCustomer);
+            _result = new Customer(_tmpId_customer,_tmpNama_customer,_tmpAlamat_customer,_tmpPhone_customer,_tmpEmail_customer,_tmpPassword_customer);
+          } else {
+            _result = null;
+          }
+          return _result;
+        } finally {
+          _cursor.close();
+          _statement.release();
+        }
+      }
+    }, $completion);
   }
 
   @NonNull

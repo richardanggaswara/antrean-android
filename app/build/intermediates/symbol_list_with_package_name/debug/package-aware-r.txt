@@ -3183,6 +3183,7 @@ id beginOnFirstDraw
 id beginning
 id bestChoice
 id blocking
+id bookingToolbar
 id bottom
 id bounce
 id bounceBoth
@@ -3192,6 +3193,7 @@ id btnAdd
 id btnCancel
 id btnGoogleSignIn
 id btnLogin
+id btnSaveBooking
 id btnSignUp
 id btnVerify
 id buttonPanel
@@ -3279,6 +3281,7 @@ id enterAlways
 id enterAlwaysCollapsed
 id etAccountType
 id etBooking
+id etCheckIn
 id etConfirmPasswordCustomer
 id etEmailCustomer
 id etEstimasi
@@ -3291,7 +3294,9 @@ id etPassword
 id etPasswordCustomer
 id etPerusahaan
 id etQr
+id etService
 id etSisa
+id etSubjectNote
 id etTanggal
 id exitUntilCollapsed
 id expand_activities_button
@@ -3579,6 +3584,7 @@ id textinput_placeholder
 id textinput_prefix_text
 id textinput_suffix_text
 id tilAccountType
+id tilCheckIn
 id tilConfirmPasswordCustomer
 id tilEmailCustomer
 id tilIdPegawai
@@ -3586,6 +3592,8 @@ id tilNamaCustomer
 id tilOtp
 id tilPassword
 id tilPasswordCustomer
+id tilService
+id tilSubjectNote
 id time
 id title
 id titleDividerNoCustom
@@ -3603,12 +3611,16 @@ id transition_scene_layoutid_cache
 id transition_transform
 id triangle
 id tvBooking
+id tvBookingSubtitle
+id tvCustomerId
 id tvEstimasi
 id tvForgotPassword
 id tvFormTitle
 id tvLoket
 id tvNomor
 id tvPerusahaan
+id tvPerusahaanEmail
+id tvPerusahaanName
 id tvPrivacyNotice
 id tvQr
 id tvResend
@@ -3755,6 +3767,7 @@ layout abc_search_dropdown_item_icons_2line
 layout abc_search_view
 layout abc_select_dialog_material
 layout abc_tooltip
+layout activity_booking
 layout activity_login
 layout activity_main
 layout activity_privacy_policy
@@ -3884,6 +3897,21 @@ string antrean_status_cancelled
 string antrean_time
 string app_name
 string appbar_scrolling_view_behavior
+string booking_back
+string booking_button
+string booking_error_check_in
+string booking_error_price
+string booking_error_price_invalid
+string booking_error_service
+string booking_error_subject
+string booking_hint_check_in
+string booking_hint_price
+string booking_hint_service
+string booking_hint_subject_note
+string booking_no_customer
+string booking_subtitle
+string booking_success
+string booking_title
 string bottom_sheet_behavior
 string bottomsheet_action_collapse
 string bottomsheet_action_expand

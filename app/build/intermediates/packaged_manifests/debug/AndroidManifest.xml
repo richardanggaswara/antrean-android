@@ -46,6 +46,10 @@
             android:name="com.example.antrean.MainActivity"
             android:exported="false" />
         <activity
+            android:name="com.example.antrean.BookingActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
             android:name="com.example.antrean.PrivacyPolicyActivity"
             android:exported="false" />
         <activity

@@ -31,7 +31,7 @@ class LoginActivity : AppCompatActivity() {
 
         val session = getSharedPreferences(PREFS_NAME, MODE_PRIVATE)
         if (session.getBoolean(KEY_REMEMBER, false)) {
-            openMain()
+            openAfterLogin(session.getString(KEY_CUSTOMER_ID, "").orEmpty())
             return
         }
 
@@ -127,25 +127,46 @@ class LoginActivity : AppCompatActivity() {
 
         binding.btnLogin.isEnabled = false
         lifecycleScope.launch {
-            val success = if (loginMode == MODE_USER) {
-                db.loginCustomerDao().login(id, password) != null
+            if (loginMode == MODE_USER) {
+                val customer = db.loginCustomerDao().login(id, password)
+                binding.btnLogin.isEnabled = true
+
+                if (customer == null) {
+                    binding.tilPassword.error = getString(R.string.login_error_invalid)
+                    return@launch
+                }
+
+                saveSession(customer.id_customer, customer.id_perusahaan)
+                openBooking()
             } else {
-                db.loginDao().login(id, password) != null
-            }
-            binding.btnLogin.isEnabled = true
+                val success = db.loginDao().login(id, password) != null
+                binding.btnLogin.isEnabled = true
 
-            if (!success) {
-                binding.tilPassword.error = getString(R.string.login_error_invalid)
-                return@launch
-            }
+                if (!success) {
+                    binding.tilPassword.error = getString(R.string.login_error_invalid)
+                    return@launch
+                }
 
-            if (binding.cbRemember.isChecked) {
-                getSharedPreferences(PREFS_NAME, MODE_PRIVATE).edit()
-                    .putBoolean(KEY_REMEMBER, true)
-                    .apply()
+                openMain()
             }
-            openMain()
         }
+    }
+
+    private fun saveSession(idCustomer: String, idPerusahaan: String) {
+        getSharedPreferences(PREFS_NAME, MODE_PRIVATE).edit()
+            .putBoolean(KEY_REMEMBER, binding.cbRemember.isChecked)
+            .putString(KEY_CUSTOMER_ID, idCustomer)
+            .putString(KEY_PERUSAHAAN, idPerusahaan)
+            .apply()
+    }
+
+    private fun openAfterLogin(idCustomer: String) {
+        if (idCustomer.isNotBlank()) openBooking() else openMain()
+    }
+
+    private fun openBooking() {
+        startActivity(Intent(this, BookingActivity::class.java))
+        finish()
     }
 
     private fun openMain() {
@@ -156,6 +177,8 @@ class LoginActivity : AppCompatActivity() {
     companion object {
         private const val PREFS_NAME = "antrean_session"
         private const val KEY_REMEMBER = "remember_me"
+        private const val KEY_CUSTOMER_ID = "id_customer"
+        private const val KEY_PERUSAHAAN = "id_perusahaan"
         private const val MODE_USER = 0
         private const val MODE_COMPANY = 1
     }

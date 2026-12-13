@@ -26,5 +26,9 @@
     {
         "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/activity_privacy_policy.xml",
         "source": "com.example.antrean.app-main-39:/layout/activity_privacy_policy.xml"
+    },
+    {
+        "merged": "com.example.antrean.app-mergeDebugResources-36:/layout/activity_booking.xml",
+        "source": "com.example.antrean.app-main-39:/layout/activity_booking.xml"
     }
 ]
